@@ -17,12 +17,12 @@
    例如： 文件读写、网络服务器的构建、网络通信、http服务器、等处理....
 # Node.js特性<br />
 Node.js uses an event-driven , non-blocking I/O model that it lightweight and efficient
-## event-driven 事件驱动
-## non-blocking I/O model 非阻塞IO模型（异步）
-## 轻量和高效
+* event-driven 事件驱动
+* non-blocking I/O model 非阻塞IO模型（异步）
+* 轻量和高效
 # Node.js package ecosystem , npm ,is the largest ecosystem of open source libraries in the world
-## npm是世界上最大的开源库生态系统
-## 绝大多数js相关的包都存放在了npm上，方便开发人员去下载使用## 
-npm install xx
+* npm是世界上最大的开源库生态系统
+* 绝大多数js相关的包都存放在了npm上，方便开发人员去下载使用## 
+* npm install xx
 
 
