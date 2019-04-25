@@ -12,5 +12,5 @@
 ## Node.js 中的javascript
 * 没有BOM、DOM
 * 有ecmascript
-* 在node.js这个js执行环境中为js提供了一些服务器级别的操作API
+* 在node.js这个js执行环境中为js提供了一些服务器级别的操作API<br />
    例如： 文件读写、网络服务器的构建、网络通信、http服务器、等处理....
