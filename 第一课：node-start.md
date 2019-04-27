@@ -33,6 +33,15 @@ Node.js uses an event-driven , non-blocking I/O model that it lightweight and ef
   ..... <br />
 * 对于fe 接触最多的是命令行工具
   自己写的很少 主要供别人开发的 webpack gulp npm
-
+#介绍
+* B/S编程
+* 模块化编程
+  requireJs<br />
+  Seajs<br />
+  @import('文件路径')<br />
+* Node 常用API
+* 异步编程（Promise 、 async 、 generator）
+* Express Web开发框架
+* es6
 
 
