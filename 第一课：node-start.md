@@ -24,5 +24,15 @@ Node.js uses an event-driven , non-blocking I/O model that it lightweight and ef
 * npm是世界上最大的开源库生态系统
 * 绝大多数js相关的包都存放在了npm上，方便开发人员去下载使用## 
 * npm install xx
+# node 能做什么
+* web 服务后台
+*  命令行工具
+  npm（node）<br />
+  git(c语言) <br />
+  hexo(node) <br />
+  ..... <br />
+* 对于fe 接触最多的是命令行工具
+  自己写的很少 主要供别人开发的 webpack gulp npm
+
 
 
