@@ -90,3 +90,36 @@ exports.add = function(x,y){
 www.baidu.com<br />
 DNS转化为ip地址定位、端口号定位的响应的应用程序(浏览器会帮你开端口号)<br />
 端口号的范围从0-65536之间<br />
+**Cotent-Type**
+<pre>
+var http = require('http')
+
+var service = http.createServer()
+
+service.on('request',function(req,res){
+  console.log('请求我的:'+ req.socket.remotePort)
+  //在服务器默认发送的数据是utf-8编码的内容
+  //但是浏览器不知道你是utf-8编码的内容
+  //浏览器在不知道服务器相应内容的编码的情况下会按照当前操作系统的默认编码去解析
+  //中文操作系统默认是gbk编码 所以会乱码，所以需要服务器告诉发送的内容是什么编码
+
+  //Content-Type告诉对方发送的数据内容是什么类型
+  
+
+  var url = req.url
+  if(url == '/plain'){
+    res.setHeader('Content-Type','text/plain;charset=utf-8')
+    res.end('hello 世界')
+  }else if(url == '/html'){
+    res.setHeader('Content-Type','text/html;charset=utf-8')
+    res.end('<p>hello</p>')
+  }
+
+})
+
+service.listen(3000,function(){
+  console.log('访问 http://127.0.0.1:3000/')
+})
+</pre>
+图片不需要指定编码，一般只为字符数据指定编码 去掉utf-8
+学会结合fs发送文件中的数据
